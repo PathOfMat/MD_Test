@@ -86,6 +86,7 @@ git merge <имя_ветки>
 ```bash
 git branch -d <имя_ветки>
 ```
+![](https://webdevkin.ru/media/img/courses/git/meme/git-naming.jpg)
 
 ## 5. Работа с удалённым репозиторием
 
@@ -144,6 +145,8 @@ git diff HEAD
    ```bash
    git clone <URL>
    ```
+![](https://webdevkin.ru/media/img/courses/git/meme/git-private-repo.jpg)
+
 2. **Создайте ветку для новой задачи**:
    ```bash
    git checkout -b feature/new-login
